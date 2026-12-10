@@ -1,0 +1,16 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    rake (13.0.1)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  rake
+
+RUBY VERSION
+  ruby 3.4.12
+
+BUNDLED WITH
+  4.0.11
